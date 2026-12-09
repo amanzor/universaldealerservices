@@ -17,7 +17,7 @@ export const pageMetadata = {
   en: {
     title: 'Florida Dealer Insurance Verification | Universal Dealer Services',
     description:
-      'Licensed, bilingual agents in your Florida dealership verify insurance on every delivery and shop each customer’s coverage free. No cost to you: we pay you rent.',
+      'A program of Universal Insurance Brokers: licensed, bilingual agents in your Florida dealership verify insurance on every delivery. Free; we pay you rent.',
     keywords: [
       'auto dealer insurance verification',
       'dealership insurance compliance Florida',
@@ -49,7 +49,7 @@ export const pageMetadata = {
   es: {
     title: 'Verificación de seguro para concesionarios | Universal Dealer Services',
     description:
-      'Agentes licenciados y bilingües verifican el seguro en cada entrega y cotizan gratis el seguro de cada cliente. Sin costo para su concesionario: le pagamos renta.',
+      'Un programa de Universal Insurance Brokers: agentes licenciados y bilingües verifican el seguro en cada entrega. Gratis para usted: le pagamos renta.',
     keywords: [
       'verificación de seguro para concesionarios',
       'agente de seguros en el concesionario',

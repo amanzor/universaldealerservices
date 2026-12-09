@@ -22,10 +22,12 @@ const jsonLd = {
   name: 'Universal Dealer Services',
   logo: `${siteUrl}/logo.png`,
   image: `${siteUrl}/hero.jpg`,
+  // Same @id the main site declares, so search engines link the two.
   parentOrganization: {
     '@type': 'InsuranceAgency',
+    '@id': 'https://www.universalinsurancebroker.com/#organization',
     name: 'Universal Insurance Brokers',
-    url: 'https://universalinsurancebroker.com',
+    url: 'https://www.universalinsurancebroker.com/',
   },
   url: siteUrl,
   telephone: '+1-239-204-2208',
